@@ -12,7 +12,7 @@ license = {file = "LICENSE.txt"}
 classifiers = [
     "Programming Language :: Python",
     "Intended Audience :: Science/Research",
-    "License :: OSI Approved :: Free To Use But Restricted",
+    "License :: Free To Use But Restricted",
     "Natural Language :: English",
     "Development Status :: 5 - Production/Stable",
     "Framework :: AiiDA"
